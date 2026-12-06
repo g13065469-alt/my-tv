@@ -1,0 +1,11 @@
+[Unit]
+Description=IPTV subscription file server
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/subs/server.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
